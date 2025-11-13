@@ -2,15 +2,12 @@ package es.etg.dam;
 
 public class Sala {
     private int aforo = 100;
-
-    public Sala(){
-    }
-
-    public void incrementar(){
+    
+    public synchronized void incrementar(){
         aforo++;
     }
 
-    public void decrementar(){
+    public synchronized void decrementar(){
         aforo--;
     }
 

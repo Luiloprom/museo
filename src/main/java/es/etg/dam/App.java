@@ -1,10 +1,10 @@
 package es.etg.dam;
 
 public class App {
-    public static int PERSONAS_ENTRADA = 10;
-    public static int PERSONAS_SALIDA = 15;
+    public static int PERSONAS_ENTRADA = 1000;
+    public static int PERSONAS_SALIDA = 1000;
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws Exception{
         Sala sala = new Sala();
         
         for (int i = 0; i < PERSONAS_ENTRADA; i++) {
@@ -17,6 +17,7 @@ public class App {
             salida.start();
         }
 
+        Thread.sleep(PERSONAS_ENTRADA + PERSONAS_SALIDA * 1);
         System.out.println(sala.getAforo());
 
 
